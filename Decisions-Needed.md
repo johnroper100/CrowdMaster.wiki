@@ -17,12 +17,4 @@
 - Uses a lot of ram especially for big simulations
 
 ## Simulation Algorithm
-### Custom (pathfinding or other)
-- Has to be written from scratch
-- Better integrated with the add-on
-
-### External library
-- Needs a python wrapper
-- More mature
-- Requires external python modules
-- Not as well integrated
+The ideas for this are now in [the algorithms page] (https://github.com/johnroper100/CrowdMaster/wiki/Simulation-Algorithms).
