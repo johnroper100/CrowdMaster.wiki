@@ -1,3 +1,5 @@
+**Note:** After looking at how Massive and Houdini work, I see that they both use a combination of simulation and procedural movement (random translation and rotation).
+
 ## Data Storage
 ### MySQL
 - Slow when used with Blender
