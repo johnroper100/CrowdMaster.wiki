@@ -5,7 +5,7 @@
 - Support for a lot of data
 - External python modules needed
 
-### Text Files (txt, Jason, etc...)
+### Text Files (txt, Json, etc...)
 - Faster than MySQL
 - Hard to sort and view
 - Can hold a lot of data
@@ -13,3 +13,14 @@
 ### Variables
 - Instant storage within the script
 - Uses a lot of ram especially for big simulations
+
+## Simulation Algorithm
+### Custom (pathfinding or other)
+- Has to be written from scratch
+- Better integrated with the add-on
+
+### External library
+- Needs a python wrapper
+- More mature
+- Requires external python modules
+- Not as well integrated
