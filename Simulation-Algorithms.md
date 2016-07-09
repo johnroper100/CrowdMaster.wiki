@@ -1,0 +1,1 @@
+Here are my ideas on what algorithm to use for each actor state.
