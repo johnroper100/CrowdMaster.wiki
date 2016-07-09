@@ -1,4 +1,3 @@
-## Blenderpeople
 * Used mysql database to store info
 * Processed animation as nla strips on each agent. Any rig worked
 * Used a single object named Ground as a ground
