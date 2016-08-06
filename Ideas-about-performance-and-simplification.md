@@ -15,4 +15,4 @@ Multithreading:
 
 Performance:
 
-Impliment a way to optimize then keyframes during or after the simulatiojn to keep file sized down. The animation may not be as accurate, but for background characters or non-closeups this would help immensely.
+- Impliment a way to optimize then keyframes during or after the simulatiojn to keep file sized down. The animation may not be as accurate, but for background characters or non-closeups this would help immensely.
