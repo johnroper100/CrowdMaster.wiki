@@ -13,6 +13,6 @@ Multithreading:
 
 - Scene segmentation - Allow sections of a scene (maybe sectioned by brain type) to be simulated and then "frozen". "Frozen" agents don't get re-simulated when "Start Simulation" is pressed but may (or may not) be included in the simulation of other agents (ie. tags are remembered for each agent and updated each frame but the animation isn't changed). Benefits: Artist should be able to work on a small section of the scene with quick (relatively) re-simulation times, if you're happy with a particular bit of the scene you can "freeze" it and then continue to adjust settings for other agents. 
 
-Animation and Sim Speed:
+Performance:
 
-An idea someone else gave me was to do what Massive does and supply an armature with a minimum amount of bones and then say to the user "If you rig your characters with this you will get the best results". Massive only allows this type of armature but we could support all and just say to use your own at your owhn risk.
+Impliment a way to optimize then keyframes during or after the simulatiojn to keep file sized down. The animation may not be as accurate, but for background characters or non-closeups this would help immensely.
