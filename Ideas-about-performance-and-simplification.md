@@ -15,4 +15,4 @@ Multithreading:
 
 Performance:
 
-- Impliment a way to optimize then keyframes during or after the simulatiojn to keep file sized down. The animation may not be as accurate, but for background characters or non-closeups this would help immensely. In some cases (eg moving straight forwards at a constant rate) we can remove keyframes without changing the animation at all.
+- Impliment a way to optimize the keyframes during or after the simulation to keep file sizes down. The animation may not be as accurate, but for background characters or non-closeups this would help immensely. In some cases (eg moving straight forwards at a constant rate) we can remove keyframes without changing the animation at all.
