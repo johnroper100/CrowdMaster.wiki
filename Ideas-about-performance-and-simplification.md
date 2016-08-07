@@ -8,11 +8,10 @@ Simplifications/workflow options:
 
 - Channel set nodes - Create nodes for setting things like sound and formation tags. 
 
-Multithreading:
-- Multi - Massive undertaking but to be really useful we kind of need this. Target for a later version but if making changes to the simulation code it would be good to keep this in the back of our minds when designing new parts.
+Performance/efficiency:
+- Multi threading - Massive undertak ing but to be really useful we kind of need this. Target for a later version but if making changes to the simulation code it would be good to keep this in the back of our minds when designing new parts.
 
 - Scene segmentation - Allow sections of a scene (maybe sectioned by brain type) to be simulated and then "frozen". "Frozen" agents don't get re-simulated when "Start Simulation" is pressed but may (or may not) be included in the simulation of other agents (ie. tags are remembered for each agent and updated each frame but the animation isn't changed). Benefits: Artist should be able to work on a small section of the scene with quick (relatively) re-simulation times, if you're happy with a particular bit of the scene you can "freeze" it and then continue to adjust settings for other agents. 
-
-Performance:
+Question. What does everyone thing about writing elements of the simulation data to cache files on disk rather than using custom properties in blender. Advantageous because we can store only the datavwe want and in a very efficient way. Disadvantages are that if the blend is moved you loose the cache. For example, the tags accosiated with each agent each frame could be stored in a binary file when using this "freezing" feature. 
 
 - Impliment a way to optimize the keyframes during or after the simulation to keep file sizes down. The animation may not be as accurate, but for background characters or non-closeups this would help immensely. In some cases (eg moving straight forwards at a constant rate) we can remove keyframes without changing the animation at all.
