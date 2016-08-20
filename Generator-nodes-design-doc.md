@@ -22,6 +22,7 @@ Other ideas:
 
 Implementation:
 - TODO once I've thought about it a bit more.
+- Certain nodes can be created at the start because they are not likely to change. (Object, Group input for example)
 - I don't think it will actually be as hard as it might seem. 
 
 Future work:
