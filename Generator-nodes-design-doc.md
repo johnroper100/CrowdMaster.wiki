@@ -28,3 +28,18 @@ Implementation:
 Future work:
 - The bpy actions attached to each cm action name could be overwritten by a node which would allow the same brain to be used for very different agents (eg. soldier and centaur could have the same brain if centaur had a different mapping of actions so that when it played the "walkCycle" action it actually plays a different one to the soldier despite having the same brain type).
 - Eventually the generation nodes could also have an output which could be piped into a SIMULATIONSPACE node (see "Ideas about performance and simplification" page for more details on scene segmentation).
+
+## Implementation
+I propose implementing generation nodes using a template system. A template would be an object that given position, rotation and scale values will create an agent(s) when a "build" method is called. Templates can wrap other templates to build up layers where each layer is only simple but the final template can be very sophisticated.
+
+The nodes I think are important and how they fit the template are as follows:
+- CREATE_TEMPLATE - This might take agentGroup, brainType, persistentTags and placeholderGeo. It creates the most basic template which will simply create a single agent at the requested position, rotation and scale. (When a user want to do things like swap props of an agent then a similar system of templates would be used but a parent object is passed instead of pos, rot, scale).
+- RANDOM - Takes a template as input. When "build" is called on this template it modifies the given rotation and/or scale values before passing on the request to the template it took as input.
+- LIST - Takes a arbitrary number of templates as input and gives each on a number. Each time "build" is called on the template created by this node it randomly selects one of the input templates weighted by the numbers assigned to each input and calls "build" on the chosen template.
+- ARRAY (or more generally any way of laying out agents) - Takes a single template as input. For each of the positions that an agent needs to be created it calls "build" on the template given to it with the position and rotation for each.
+- GENERATE - Takes any number of templates as input. It has a big button on the node labelled "GENERATE" which when pressed called "build" on all the templates it has been passed.
+
+The only two socket types needed for this would be TEMPLATE and GEOTEMPLATE which should hopefully keep things simple.
+
+For more info on this method of though please see:
+https://en.wikipedia.org/wiki/Builder_pattern
