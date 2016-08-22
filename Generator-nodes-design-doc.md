@@ -43,3 +43,51 @@ The only two socket types needed for this would be TEMPLATE and GEOTEMPLATE whic
 
 For more info on this method of though please see:
 https://en.wikipedia.org/wiki/Builder_pattern
+
+##List of nodes
+- GEO_TEMPLATE
+  Inputs: None
+  Settings: Name of object
+  Output: GeoTemplate
+- GEO_SWITCH
+  Inputs: GeoTemplate inputs. Always one more input than there are connected. (see PRIORITY logic node for help implementing variable number of inputs).
+  Settings: Float for each of the inputs to act as probability weighting.
+  Output: GeoTemplate
+- GEO_PARENT
+  Inputs: GeoTemplate Parent
+          GeoTemplate Child
+  Setting: The name of an objected in the parent which the child input will be parented to.
+  Output: GeoTemplate
+
+- TEMPLATE
+  Inputs: GeoTemplate Agent geometry
+  Settings: name of brain type
+  Output: Template
+- TEMPLATE_SWITCH
+  Inputs: Template inputs. Always one more input than there are connected. (see PRIORITY logic node for help implementing variable number of inputs).
+  Settings: Float for each of the inputs to act as probability weighting.
+  Output: Template
+- RANDOM
+  Inputs: Template
+  Settings: boolean overwrite rotation (as opposed to modifying the rotation)
+            vector rotation
+            vector rotation varience
+            boolean overwrite scale
+            float scale
+            float scale varience
+  Output: Template
+- LAYOUT
+  Inputs: Template
+  Settings: Drop down containing array, in radius, in circle, random, etc...
+            (The rest of the settings depend on the drop down will be similar to current generation script but with out things like agent group or scale because other nodes deal with this).
+  Output: Template
+- SET_TAG
+  Inputs: Template
+  Settings: Tag name
+            float tag initial value
+  Output: Template
+
+- GENERATE
+  Inputs: Any number of templates
+  Settings: Big "GENERATE" button!
+  Outputs: None (for now)
