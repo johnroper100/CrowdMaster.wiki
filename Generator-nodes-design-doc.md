@@ -49,133 +49,133 @@ https://en.wikipedia.org/wiki/Builder_pattern
 
   Inputs:
     
-    None
+        None
 
   Settings:
 
-    Name of object
+        Name of object
 
   Output:
 
-    GeoTemplate
+        GeoTemplate
 
 
 - GEO_SWITCH
 
   Inputs:
 
-    GeoTemplate inputs. Always one more input than there are connected. (see PRIORITY logic node for help implementing variable number of inputs).
+        GeoTemplate inputs. Always one more input than there are connected. (see PRIORITY logic node for help implementing variable number of inputs).
 
   Settings:
 
-    Float for each of the inputs to act as probability weighting.
+        Float for each of the inputs to act as probability weighting.
 
   Output:
 
-    GeoTemplate
+        GeoTemplate
 
 
 - GEO_PARENT
 
   Inputs:
   
-    GeoTemplate Parent
+        GeoTemplate Parent
 
-    GeoTemplate Child
+        GeoTemplate Child
 
   Setting:
 
-     The name of an objected in the parent which the child input will be parented to.
+         The name of an objected in the parent which the child input will be parented to.
 
   Output:
 
-    GeoTemplate
+        GeoTemplate
 
 - TEMPLATE
 
   Inputs:
 
-    GeoTemplate Agent geometry
+        GeoTemplate Agent geometry
 
   Settings:
 
-    name of brain type
+        name of brain type
 
   Output:
  
-    Template
+        Template
 
 
 - TEMPLATE_SWITCH
 
   Inputs:
 
-    Template inputs. Always one more input than there are connected. (see PRIORITY logic node for help implementing variable number of inputs).
+        Template inputs. Always one more input than there are connected. (see PRIORITY logic node for help implementing variable number of inputs).
 
   Settings:
 
-    Float for each of the inputs to act as probability weighting.
+        Float for each of the inputs to act as probability weighting.
 
   Output:
 
-    Template
+        Template
 
 
 - RANDOM
 
   Inputs:
 
-    Template
+        Template
 
   Settings:
 
-    boolean overwrite rotation (as opposed to modifying the rotation)
+        boolean overwrite rotation (as opposed to modifying the rotation)
 
-    vector rotation
+        vector rotation
 
-    vector rotation varience
+        vector rotation varience
 
-    boolean overwrite scale
+        boolean overwrite scale
 
-    float scale
+        float scale
 
-    float scale varience
+        float scale varience
 
   Output:
 
-    Template
+        Template
 
 
 - LAYOUT
 
   Inputs:
 
-    Template
+        Template
 
   Settings:
 
-    Drop down containing array, in radius, in circle, random, etc... (The rest of the settings depend on the drop down will be similar to current generation script but with out things like agent group or scale because other nodes deal with this).
+        Drop down containing array, in radius, in circle, random, etc... (The rest of the settings depend on the drop down will be similar to current generation script but with out things like agent group or scale because other nodes deal with this).
 
   Output: 
 
-    Template
+        Template
 
 
 - SET_TAG
 
   Inputs:
 
-    Template
+        Template
 
   Settings:
 
-    Tag name
+        Tag name
 
-    float tag initial value
+        float tag initial value
 
   Output:
   
-    Template
+        Template
 
 
 
@@ -183,12 +183,12 @@ https://en.wikipedia.org/wiki/Builder_pattern
 
   Inputs:
 
-    Any number of templates
+        Any number of templates
 
   Settings:
 
-    Big "GENERATE" button!
+        Big "GENERATE" button!
 
   Outputs:
 
-    None
+        None
