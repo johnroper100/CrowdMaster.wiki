@@ -1,4 +1,4 @@
-This page is here to set out ideas for design of the node system for generating agents. Anyone with ideas please pitch in and feel free to add to this document (and/or smother it in questions to get me to better explain if things aren't clear!).
+This page is here to set out ideas for design of the node system for generating agents. Anyone with ideas please pitch in and feel free to add to this document (and/or smother it in questions to get us to better explain things if they aren't clear!).
 
 The goals include:
 - Very simply cases should have very simple node trees. The simplest node tree should be three nodes: A template node, a positioning node, and a generate node.
