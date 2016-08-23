@@ -1,7 +1,7 @@
 This page is here to set out ideas for design of the node system for generating agents. Anyone with ideas please pitch in and feel free to add to this document (and/or smother it in questions to get me to better explain if things aren't clear!).
 
 The goals include:
-- Very simply cases should have very simple node trees. For a scene with many identical agents maybe 2-3 nodes should be the target?)
+- Very simply cases should have very simple node trees. The simplest node tree should be three nodes: A template node, a positioning node, and a generate node.
 - Easily allow the procedural adding of variation to the scene.
 - Very clear in which order nodes need to be added and how they can be connected. This could be in the way the "Add node" menu is set out (ie from first nodes added to last nodes added) and it can be in the colouring of the node connections (ie start red, then yellow, green, blue etc...).
 
