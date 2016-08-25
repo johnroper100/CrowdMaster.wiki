@@ -1,0 +1,18 @@
+To make an effective crowd simulator the agents need to be able to interact effectively. Currently the agents can interact at a distance be there isn't any way to synchronise actions so that they can interact by "touch". This page is here to start collecting ideas and because in doing so it may help to decide how to proceed with other work relating to the action playback system.
+
+Goals:
+- Should act within the same system used to playback all the other actions.
+- Doesn't require too many nodes to use but at the same time the artist should retain control
+- Agents should be able to remain "aware" of what's around them and not get locking into long sequences of predefined motions
+- Deal well with large numbers of motion clips and the even larger number of combinations they can be paired in (to the point where motion capture could be used to generate 10s of different attacks for a fighting agent and a similar number of defences and it would be feasible to have these all used without the brain graph becoming impractically huge).
+- Give the option to accurately align agents so important contact points are correct (eg. two agents handshaking should have their hands properly align). This could potentially be achieved with more nodes in the brain graph however it would be fiddly, time consuming and difficult to understand by someone looking at a pre-assembled brain.
+
+- Maybe too ambitious but it would be nice if actions could be chosen and synchronised between several agents simultaneously. 
+
+Potential solutions:
+(The solution is likely to be a combination of many of the ideas suggested so each suggestion can potentially address a smaller issue)
+- SYNC node - Have a new state node which takes over and does all the work. Disadvantages: Very little control, does the other agent just jump into the SYNC node when another nearby agent does?
+- Output to tags - Output details of the animation into tags. Disadvantage: Would lead to extremely complex brain graphs if used on it's own.
+- Master/Slave vs Cooperating - Master slave could possibly be simpler but how is master chosen?
+- Message passing - Possibly implemented by allowing agents to set other agents tags. Agents "tell" each other what they are about to do. Or maybe they broadcast when they want to be master but how do we deal with clashes?
+...
