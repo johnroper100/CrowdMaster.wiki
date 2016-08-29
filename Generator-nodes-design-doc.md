@@ -192,3 +192,6 @@ https://en.wikipedia.org/wiki/Builder_pattern
   Outputs:
 
         None
+
+# Wishlist
+1) All object and group search fields should be a node input
