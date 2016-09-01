@@ -1,4 +1,4 @@
-![CrowdMaster logo](https://github.com/johnroper100/CrowdMaster/raw/master/CrowdMaster-logo.gif)
+![CrowdMaster logo](http://jmroper.com/crowdmaster/img/CrowdMaster-logo.gif)
 # Welcome to the CrowdMaster wiki!
 
 Here is where all the documentation for the CrowdMaster add-on will be held. 
