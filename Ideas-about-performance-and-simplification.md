@@ -4,8 +4,6 @@ Simplifications/workflow options:
 
 - Input node - Drop downs for everything. One drop down to begin with which once selected creates another drop down with the available functions for the first option. For example, option ("Sound", "Formation", ...). If Formation is selected then another option appears for entering the name of a frequency. Then a last drop down with ("dz", "dx", "dist"). Advantages: May execute faster, much clearer for the user. Disadvantages: Lots of extra work getting channels to publish what functions are available, I don't know if it's possible to dynamically create the contents of drop down menus so all possible drop downs may have to be added as properties, Python can't be used to adjust the result (eg. "State.speed + 2").
 
-- Graph node - Add a float property which simply multiplies the output. I think this could potentially cut down on the number of nodes needed for common tasks because map nodes usually only have he last value different to the default which is equivalent to just multiplying by a constant.
-
 - Channel set nodes - Create nodes for setting things like sound and formation tags. 
 
 Performance/efficiency:
