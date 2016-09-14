@@ -5,3 +5,6 @@ Planned feature list for CrowdMaster
 - Cloth
 - Agent generation progress
 - Graph node BGL graph
+- Action synchronisation
+- Action groups
+- IK rigs
