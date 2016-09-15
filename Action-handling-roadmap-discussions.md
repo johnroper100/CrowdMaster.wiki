@@ -1,3 +1,20 @@
+# Action management
+Handling actions individually will sometimes be necessary but mostly it is much more cumbersome than necessary. Therefore we need a way to group/classify actions so that they can be dealt with in bulk.
+
+Questions:
+
+- Could each action have multiple groups?
+
+# Driving actions from outputs
+Actions should be able to be automatically chosen and modified to fit the output of an agent. Eg. the speed of an agent should change the speed of a walk cycle. Or if the agent speeds up then blend the actions into a running animation.
+
+Questions:
+
+- How does the user specify which actions go with which output. Could it be done automatically? From the changes in location and rotation in the second action?
+
+- For actions that transition out of the current state how does the user specify which is the next state if there is more than one transition out of each state.
+
+# Action synchronisation
 To make an effective crowd simulator the agents need to be able to interact effectively. Currently the agents can interact at a distance be there isn't any way to synchronise actions so that they can interact by "touch". This page is here to start collecting ideas and because in doing so it may help to decide how to proceed with other work relating to the action playback system.
 
 Goals:
@@ -13,9 +30,9 @@ Goals:
 - Give the option to accurately align agents so important contact points are correct (eg. two agents handshaking should have their hands properly align). This could potentially be achieved with more nodes in the brain graph however it would be fiddly, time consuming and difficult to understand by someone looking at a pre-assembled brain.
 
 
-- Maybe too ambitious but it would be nice if actions could be chosen and synchronised between several agents simultaneously. 
+- Maybe too ambitious but it would be nice if actions could be chosen and synchronised between several (ie. more than 2) agents simultaneously. 
 
-Potential solutions:
+# Potential solutions
 
 (The solution is likely to be a combination of many of the ideas suggested so each suggestion can potentially address a smaller issue)
 
