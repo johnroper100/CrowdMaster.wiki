@@ -9,3 +9,4 @@ Planned feature list for CrowdMaster
 - Action groups
 - Action time stretching
 - IK rigs
+- Projectiles
