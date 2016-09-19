@@ -6,7 +6,6 @@ Planned feature list for CrowdMaster
 - Agent generation progress
 - Graph node BGL graph
 - Action synchronisation
-- Action groups
 - Action time stretching
 - IK rigs
 - Projectiles
