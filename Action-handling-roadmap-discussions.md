@@ -44,4 +44,14 @@ Goals:
 
 - Message passing - Possibly implemented by allowing agents to set other agents tags. Agents "tell" each other what they are about to do. Or maybe they broadcast when they want to be master but how do we deal with clashes?
 
-...
+# Proposed solution
+
+- Sync option for Action and Action Group nodes.
+
+- Any state that is a sync state will become active when the previous state is about to finish. When active it will "Tell" any agents passed to it's value input which action it is doing.
+
+- An action state in sync mode cannot be moved into unless it matches an action that it can "Hear" another agent telling it. (Action pairing UI tbc).
+
+- If two agents both "Tell" each other they are moving into a certain state then the one with the highest value (Value input of the state node) will win and the other will only be able to move into the matching state.
+
+- Each action pair will have a relative offset (pos and loc) which can be used to adjust agents to properly align while performing actions.
