@@ -46,12 +46,38 @@ Goals:
 
 # Proposed solution
 
+- The user defines pairs of actions which could include actions (what if an action and group share the same name?).
+
+- Each action pair can have a relative offset (pos and loc) which can be used to adjust agents to properly align while performing actions.
+
 - Sync option for Action and Action Group nodes.
 
-- Any state that is a sync state will become active when the previous state is about to finish. When active it will "Tell" any agents passed to it's value input which action it is doing.
+- Any state that is a sync state will become active when connected to the output of the current state. When active it will "Tell" any agents passed to it's value input which action it can go to next.
 
-- An action state in sync mode cannot be moved into unless it matches an action that it can "Hear" another agent telling it. (Action pairing UI tbc).
+- At the end of each frame the SyncManager looks at all the agents and resolves which sync actions (if any) should be moved to in the next frame.
 
-- If two agents both "Tell" each other they are moving into a certain state then the one with the highest value (Value input of the state node) will win and the other will only be able to move into the matching state.
+- The SyncManager (SM) looks at each pair of agents (y, z) that have told each other actions (eg. values in "z tells y" and "y tells z"). If only one agent tells then that pair is ignored. For each action (a) told from y to z (YToZ) the SM looks up the paired action (p). If p is in what z told y (ZToY) then the values associated with a and p are multiplied. The pair of actions between y and z with the highest score are added to a list of possible actions ( (y, z), (a, b), YToZ[a] * ZToY[b] ).
 
-- Each action pair will have a relative offset (pos and loc) which can be used to adjust agents to properly align while performing actions.
+- The list of possible actions is then sorted by the last value. Working from largest score to smallest the SM looks at which agents each possible action refers to. If either have already been assigned an action then this possibility is discarded. Otherwise the two agents are set to move to the given actions during the next frame and the agents are marked as having been assigned sync actions for this frame.
+
+- For example:
+
+        Action pairings : {"attack":"defence", "defence":"attack", "kill":"die", "die":"kill"}
+
+        z tells y : {"attack":0.6, "defence":0.2, "kill":0.1, "die":0.0}
+        z tells x : {"attack":0.5, "defence":0.5, "kill":0.0, "die":0.0}
+        x tells z : {"attack":0.9}
+        y tells z : {"attack":0.1, "defence":0.9}
+
+        Possible pairs:
+        ( (z, y), ("attack", "defence"), 0.54 )
+        ( (x, z), ("attack", "defence"), 0.45 )
+        
+        ( (z, y), ("attack", "defence"), 0.02 ) was also possible pair but 0.02 < 0.54 so this one is ignored.
+
+        Each action is inspected in turn:
+
+        z and y haven't been seen before so "attack" is assigned to z and "defence" to y.
+        z has already been seen this frame so this pair gets discarded.
+
+- While sync actions are being played the SM can move the agents to properly align them? (can decide exactly how this works at a later time.
