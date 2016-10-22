@@ -80,4 +80,4 @@ Goals:
         z and y haven't been seen before so "attack" is assigned to z and "defence" to y.
         z has already been seen this frame so this pair gets discarded.
 
-- While sync actions are being played the SM can move the agents to properly align them? (can decide exactly how this works at a later time.
+- While sync actions are being played the SM can move the agents to properly align them? (can decide exactly how this works at a later time)
